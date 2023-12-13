@@ -59,7 +59,7 @@ const Share = ({ id }: { id: string}) => {
           </Label>
           <Input
             id="link"
-            defaultValue={`http://localhost:3000//thread/${id}`}
+            defaultValue={`https://threads-app-tau-three.vercel.app/thread/${id}`}
             readOnly
           />
         </div>
