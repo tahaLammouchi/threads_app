@@ -78,7 +78,7 @@ const PostThread = ({ userId , action, thread }: {userId: string, action: string
       image: values.image,
       text: values.thread,
       author: JSON.parse(userId),
-      communityId : organization ? organization.id : null ,
+      communityId : organization ? organization.id : null,
       path: pathname,
     });
     router.push("/");
